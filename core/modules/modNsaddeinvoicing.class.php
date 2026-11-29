@@ -20,11 +20,11 @@
 
 /**
  *  \defgroup   nsaddeinvoicing     Module Nsaddeinvoicing
- *  \brief      Nsaddeinvoicing module descriptor.
+ *  \brief      Descripteur du module Nsaddeinvoicing.
  *
  *  \file       htdocs/nsaddeinvoicing/core/modules/modNsaddeinvoicing.class.php
  *  \ingroup    nsaddeinvoicing
- *  \brief      Description and activation file for module Nsaddeinvoicing
+ *  \brief      Fichier de description et d'activation du module Nsaddeinvoicing
  */
 include_once DOL_DOCUMENT_ROOT . '/core/modules/DolibarrModules.class.php';
 
@@ -36,7 +36,7 @@ class modNsaddeinvoicing extends DolibarrModules
 	/**
 	 * Constructeur. Définit les noms, constantes, répertoires, boîtes, droits
 	 *
-	 * @param DoliDB $db Database handler
+	 * @param DoliDB $db Gestionnaire de base de données
 	 */
 	public function __construct($db)
 	{
@@ -62,7 +62,7 @@ class modNsaddeinvoicing extends DolibarrModules
 		// Définit quelques fonctionnalités prises en charge par le module (triggers, login, substitutions, menus, css, etc.)
 		$this->module_parts = array(
 			'triggers' => 0,
-			'css' => array('/nsaddeinvoicing/css/nsaddeinvoicing.css.php'),
+			'css' => array('/nsaddeinvoicing/css/nsaddeinvoicing.css.php', '/nsaddeinvoicing/framework/css/nsinfo.css.php', '/nsaddeinvoicing/framework/css/nsfa.css.php'),	// framework NSINFO intégré
 			/* BEGIN MODULEBUILDER HOOKSCONTEXTS */
 			'hooks' => array('invoicesuppliercard'),
 			/* END MODULEBUILDER HOOKSCONTEXTS */
@@ -70,7 +70,7 @@ class modNsaddeinvoicing extends DolibarrModules
 		$this->dirs = array("/nsaddeinvoicing/temp");
 		$this->config_page_url = array("setup.php@nsaddeinvoicing");
 		$this->hidden = false;
-		$this->depends = array('modNsinfo');	// Framework NSINFO (vérifié dans init() : activation refusée si non activé)
+		$this->depends = array();	// Framework NSINFO intégré dans framework/ (commande « framework ») : le module nsinfo n'est plus nécessaire
 		$this->requiredby = array();
 		$this->conflictwith = array();
 		$this->langfiles = array("nsaddeinvoicing@nsaddeinvoicing");
@@ -145,16 +145,6 @@ class modNsaddeinvoicing extends DolibarrModules
 	public function init($options = '')
 	{
 		global $langs;
-
-		// Le framework NSINFO (module nsinfo) doit être installé et activé, en version 23.8.0 au minimum (backport des
-		// fonctions de Dolibarr 23 utilisées par les pages générées par ModuleBuilder)
-		$nsinfoversion = (string) @file_get_contents(dol_buildpath('/nsinfo/VERSION'));
-		if (!isModEnabled('nsinfo') || version_compare(trim($nsinfoversion), '23.8.0', '<')) {
-			$langs->load('nsaddeinvoicing@nsaddeinvoicing');
-			$this->error = $langs->trans('NsaddeinvoicingErrorNsinfoRequired');
-			dol_syslog(get_class($this).'::init '.$this->error, LOG_ERR);
-			return 0;
-		}
 
 		$result = $this->_load_tables('/nsaddeinvoicing/sql/');
 		if ($result < 0) {

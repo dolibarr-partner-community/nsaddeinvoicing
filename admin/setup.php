@@ -19,7 +19,7 @@
 /**
  * \file    nsaddeinvoicing/admin/setup.php
  * \ingroup nsaddeinvoicing
- * \brief   Nsaddeinvoicing setup page.
+ * \brief   Page de configuration de Nsaddeinvoicing.
  */
 
 // Chargement de l'environnement Dolibarr
@@ -43,10 +43,10 @@ require_once DOL_DOCUMENT_ROOT.'/core/lib/admin.lib.php';
 require_once DOL_DOCUMENT_ROOT.'/core/class/html.formother.class.php';
 require_once DOL_DOCUMENT_ROOT.'/core/class/html.form.class.php';
 dol_include_once('/nsaddeinvoicing/lib/nsaddeinvoicing.lib.php');
-dol_include_once('/nsinfo/lib/setup.lib.php');
+dol_include_once('/nsaddeinvoicing/framework/lib/nsaddeinvoicingfw.lib.php');
 
 // Translations
-$langs->loadLangs(array("admin", "nsinfo@nsinfo", "nsaddeinvoicing@nsaddeinvoicing"));
+$langs->loadLangs(array("admin", "nsaddeinvoicingfw@nsaddeinvoicing", "nsaddeinvoicing@nsaddeinvoicing"));
 
 // Contrôle d'accès
 if (!$user->admin) accessforbidden();
@@ -61,7 +61,7 @@ $valuetxt = GETPOST($vartxt, 'alpha');
 $varcolor = GETPOST('varcolor', 'alpha');
 $varround = GETPOST('varround', 'alpha');
 $value = GETPOST('value', 'alpha');
-$varlist = GETPOST('varlst', 'aZ09');	// Types listsel / seltags / multilistsel de nsinfoSetup()
+$varlist = GETPOST('varlst', 'aZ09');	// Types listsel / seltags / multilistsel de nsaddeinvoicingfw_nsinfoSetup()
 
 
 $arrayofparameters = array(
@@ -83,7 +83,7 @@ $defaultvalue = isset($arrayofparameters[$var]['default']) ? $arrayofparameters[
 
 include DOL_DOCUMENT_ROOT.'/core/actions_setmoduleoptions.inc.php';
 
-nsinfoAction($action, $var, $value, $vartxt, $varround, $valuetxt, $defaultvalue, $varcolor, $varlist, '', '', $arrayofparameters);
+nsaddeinvoicingfw_nsinfoAction($action, $var, $value, $vartxt, $varround, $valuetxt, $defaultvalue, $varcolor, $varlist, '', '', $arrayofparameters);
 
 
 /*
@@ -105,7 +105,7 @@ print load_fiche_titre($langs->trans($page_name), $linkback, 'object_nsaddeinvoi
 $head = nsaddeinvoicingAdminPrepareHead();
 print dol_get_fiche_head($head, 'settings', $langs->trans("Settings"), -1, "nsaddeinvoicing@nsaddeinvoicing");
 
-nsinfoSetup($arrayofparameters);
+nsaddeinvoicingfw_nsinfoSetup($arrayofparameters);
 
 // Fin de page
 print dol_get_fiche_end();

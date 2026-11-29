@@ -21,7 +21,7 @@
  * \brief   Fichiers de bibliothèque avec les fonctions communes de Nsaddeinvoicing
  */
 
-dol_include_once('/nsinfo/backport/backport.inc.php');	// Framework NSINFO : fonctions de Dolibarr 23 utilisées par les pages générées par ModuleBuilder
+dol_include_once('/nsaddeinvoicing/framework/lib/nsaddeinvoicingfw.lib.php');	// Framework NSINFO : fonctions de Dolibarr 23 utilisées par les pages générées par ModuleBuilder
 
 /**
  * Prépare l'en-tête des pages d'administration
@@ -32,7 +32,7 @@ function nsaddeinvoicingAdminPrepareHead()
 {
 	global $db, $langs, $conf;
 
-	$langs->loadLangs(array("admin", "nsinfo@nsinfo", "nsaddeinvoicing@nsaddeinvoicing"));
+	$langs->loadLangs(array("admin", "nsaddeinvoicingfw@nsaddeinvoicing", "nsaddeinvoicing@nsaddeinvoicing"));
 
 	$h = 0;
 	$head = array();
@@ -56,24 +56,24 @@ function nsaddeinvoicingAdminPrepareHead()
 	}
 
 	if (getDolGlobalString('MAIN_MULTILANGS')) {
-		$head[$h][0] = dol_buildpath("/nsinfo/admin/trad_module.php?namemodule=nsaddeinvoicing", 1);
+		$head[$h][0] = dol_buildpath("/nsaddeinvoicing/framework/admin/trad_module.php?namemodule=nsaddeinvoicing", 1);
 		$head[$h][1] = '<i class="fas fa-robot paddingright pictofixedwidth valignmiddle" style="color: #2E7D32"></i>' . $langs->trans("NsinfoTradTab");
 		$head[$h][2] = 'trad';
 		$h++;
 	}
 
-	$head[$h][0] = dol_buildpath("/nsinfo/admin/config_module.php?namemodule=nsaddeinvoicing", 1);
+	$head[$h][0] = dol_buildpath("/nsaddeinvoicing/framework/admin/config_module.php?namemodule=nsaddeinvoicing", 1);
 	$head[$h][1] = '<i class="fas fa-save paddingright pictofixedwidth valignmiddle" style="color: #2E9E5B"></i>' . $langs->trans("NsinfoCfgTab");
 	$head[$h][2] = 'configmodule';
 	$h++;
 
-	$head[$h][0] = dol_buildpath("/nsinfo/admin/changelog_module.php?namemodule=nsaddeinvoicing", 1);
+	$head[$h][0] = dol_buildpath("/nsaddeinvoicing/framework/admin/changelog_module.php?namemodule=nsaddeinvoicing", 1);
 	$head[$h][1] = '<i class="fas fa-code-branch paddingright pictofixedwidth valignmiddle" style="color: #3879B2"></i>' . $langs->trans("NSINFOChangeLog");
 	$head[$h][2] = 'changelog';
 	$h++;
 
 
-	$head[$h][0] = dol_buildpath("/nsinfo/admin/about_module.php?namemodule=nsaddeinvoicing", 1);
+	$head[$h][0] = dol_buildpath("/nsaddeinvoicing/framework/admin/about_module.php?namemodule=nsaddeinvoicing", 1);
 	$head[$h][1] = '<i class="fab fa-readme paddingright pictofixedwidth valignmiddle" style="color: #14182B"></i>' . $langs->trans("About");
 	$head[$h][2] = 'about';
 	$h++;

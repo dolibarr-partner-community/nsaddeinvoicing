@@ -20,7 +20,7 @@
 /**
  * \file    nsaddeinvoicing/admin/about.php
  * \ingroup nsaddeinvoicing
- * \brief   About page of module Nsaddeinvoicing.
+ * \brief   Page À propos du module Nsaddeinvoicing.
  */
 
 // Chargement de l'environnement Dolibarr
@@ -85,7 +85,7 @@ $backtopage = GETPOST('backtopage', 'alpha');
  * Actions
  */
 
-// None
+// Aucune
 
 
 /*

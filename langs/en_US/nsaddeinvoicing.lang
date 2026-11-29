@@ -14,7 +14,6 @@ NsaddeinvoicingDescription = E-invoicing add-on
 # Page d'administration
 #
 NsaddeinvoicingSetup = E-invoicing add-on - Setup
-NsaddeinvoicingErrorNsinfoRequired = The NSINFO framework version 23.8.0 or more is required: the module "NS INFO" (nsinfo) must be installed and enabled before enabling the module "E-invoicing add-on".
 Settings = Settings
 NSADDEINVOICING_GENERAL1=Options
 NSADDEINVOICING_DROPDOWN_OVERFLOW = Force the dropdown list to overflow the popup

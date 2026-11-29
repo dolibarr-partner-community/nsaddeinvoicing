@@ -18,7 +18,7 @@
 /**
  * \file    nsaddeinvoicing/css/nsaddeinvoicing.css.php
  * \ingroup nsaddeinvoicing
- * \brief   Styles of the module Nsaddeinvoicing (loaded on all pages)
+ * \brief   Styles du module Nsaddeinvoicing (chargés sur toutes les pages)
  */
 
 if (!defined('NOREQUIRESOC')) {

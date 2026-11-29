@@ -22,7 +22,7 @@
  */
 
 /**
- * Class ActionsNsaddeinvoicing
+ * Classe ActionsNsaddeinvoicing
  */
 class ActionsNsaddeinvoicing
 {
@@ -202,8 +202,8 @@ class ActionsNsaddeinvoicing
 			return 0;
 		}
 		$langs->load('nsaddeinvoicing@nsaddeinvoicing');
-		dol_include_once('/nsinfo/lib/nsinfo.lib.php');
-		if (!function_exists('nsinfoFaIcon')) {
+		dol_include_once('/nsaddeinvoicing/framework/lib/nsaddeinvoicingfw.lib.php');
+		if (!function_exists('nsaddeinvoicingfw_nsinfoFaIcon')) {
 			return 0;
 		}
 		if (empty($obj->lines)) {
@@ -223,7 +223,7 @@ class ActionsNsaddeinvoicing
 		$products = $this->getSupplierProducts($obj);
 		$conf = array(
 			'lines' => $lines, 'products' => $products,
-			'icons' => array('change' => nsinfoFaIcon('arrows-rotate', '#3879B2', 'solid', 'pictofixedwidth'), 'delete' => nsinfoFaIcon('trash-can', '#C62828', 'solid', 'pictofixedwidth'), 'actions' => nsinfoFaIcon('list-check', '#5A2D82', 'solid', 'pictofixedwidth')),
+			'icons' => array('change' => nsaddeinvoicingfw_nsinfoFaIcon('arrows-rotate', '#3879B2', 'solid', 'pictofixedwidth'), 'delete' => nsaddeinvoicingfw_nsinfoFaIcon('trash-can', '#C62828', 'solid', 'pictofixedwidth'), 'actions' => nsaddeinvoicingfw_nsinfoFaIcon('list-check', '#5A2D82', 'solid', 'pictofixedwidth')),
 			'txt' => array(
 				'actions' => $langs->transnoentitiesnoconv('NsaddeinvoicingActions'), 'change' => $langs->transnoentitiesnoconv('NsaddeinvoicingChangeRef'), 'delete' => $langs->transnoentitiesnoconv('NsaddeinvoicingDeleteLines'),
 				'current' => $langs->transnoentitiesnoconv('NsaddeinvoicingCurrentRef'), 'new' => $langs->transnoentitiesnoconv('NsaddeinvoicingNewRef'), 'keep' => $langs->transnoentitiesnoconv('NsaddeinvoicingKeep'),

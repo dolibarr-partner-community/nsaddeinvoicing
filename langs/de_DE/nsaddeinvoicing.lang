@@ -36,7 +36,6 @@ NSADDEINVOICING_DROPDOWN_OVERFLOW = Dropdown-Liste über das Popup hinaus anzeig
 NSADDEINVOICING_DROPDOWN_OVERFLOW_Tooltip = Im Fenster « Referenz ändern » wird die Produktliste über dem Popup statt darin angezeigt. Aktivieren, wenn die Liste abgeschnitten oder fehlerhaft angezeigt wird (insbesondere Browser unter macOS).
 NSADDEINVOICING_POPUP_HEIGHT = Höhe des Popups auf die Höhe der Standard-Dropdown-Liste erzwingen
 NSADDEINVOICING_POPUP_HEIGHT_Tooltip = Im Fenster « Referenz ändern » wird das Popup nach unten um die Höhe der Produktliste vergrößert (Suchfeld und 200 px Ergebnisse): Die unter der letzten Zeile geöffnete Liste passt ins Popup, ohne abgeschnitten zu werden (Anzeige unter macOS).
-NsaddeinvoicingErrorNsinfoRequired = Das NSINFO-Framework ab Version 23.8.0 ist erforderlich: das Modul « NS INFO » (nsinfo) muss installiert und aktiviert sein, bevor das Modul « E-Invoicing-Ergänzung » aktiviert wird.
 NsaddeinvoicingArea = E-Invoicing-Ergänzung
 
 # Actions de masse sur les lignes

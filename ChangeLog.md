@@ -1,5 +1,10 @@
 # CHANGELOG NSADDEINVOICING FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
+## 1.0.3 - 29/11/2026
+- Framework NSINFO intégré au module (dossier framework/, nsinfo 24.0.9), limité à ce que le module utilise : fonctions reprises une à une avec leur provenance (framework/lib/nsaddeinvoicingfw.lib.php), onglets Traduction / Sauvegarde des paramètres / ChangeLog / À propos, styles et pictos Font Awesome 7, clés de langue utilisées (nsaddeinvoicingfw.lang). Le module nsinfo n'est plus nécessaire : dépendance et contrôle à l'activation supprimés ; fonctions préfixées (nsaddeinvoicingfw_) pour cohabiter avec un module nsinfo installé, quelle que soit sa version. Désactiver puis réactiver le module après la mise à jour
+- Commentaires du code restés en anglais traduits en français
+- Dépôt GitHub déplacé vers dolibarr-partner-community/nsaddeinvoicing
+
 ## 1.0.2 - 25/11/2026
 - Commentaires du code traduits en français (PHP, CSS et fichiers de langue)
 - Réglages : option « Forcer le débordement de la liste déroulante hors de la popup » (désactivée par défaut) : dans la fenêtre « Changer la référence », la liste des produits s'affiche au-dessus de la popup au lieu d'y être coupée (affichage sous macOS)

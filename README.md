@@ -3,7 +3,7 @@
 ## Informations
 
 - Numéro du module : 136507
-- Dernière mise à jour : 25/11/2026
+- Dernière mise à jour : 29/11/2026
 - Éditeur : [NSINFO](https://www.ns-info.fr)
 - Thème : Eldy Menu
 - Licence : GPLv3
@@ -11,18 +11,17 @@
 
 ### Version
 
-- Version : 1.0.2
+- Version : 1.0.3
 - Durée de garantie : permanente
 - PHP : 7.4 - 8.3
 - Compatibilité : Dolibarr 20.0.0 - 24.0.x
-- NSINFO Framework : 24.0.7
+- NSINFO Framework : 24.0.9 (intégré au module)
 
 ## Liens
 
 - Support & Assistance : [Forum dolibarr.fr](https://dolibarr.fr) / Par mail à contact@ns-info.fr
 - Support déclaration : [Ticket](https://support.ns-info.fr/)
 - Documentation : [Wiki](https://www.ns-info.fr/)
-- Nsinfo Framework : [Télécharger Nsinfo](https://www.dolistore.com/product.php?id=713)
 - D'autres modules développés par NSINFO disponibles sur [Dolistore.com](https://www.dolistore.com/index.php?controller=search&orderby=position&orderway=desc&tag=&website=marketplace&search_query=NSINFO)
 
 ## Fonctionnalités
@@ -43,8 +42,7 @@ Nsaddeinvoicing : Complément e-invoicing, sans aucune modification du Core.
 
 ## Installation
 
-**Prérequis : le framework NSINFO (module « NS INFO ») doit être installé et activé, version 24.0.7 ou supérieure.**
-Sans lui, l'activation du module est refusée avec un message d'erreur.
+Le framework NSINFO est intégré au module (dossier `framework/`, seulement ce que le module utilise) : le module « NS INFO » n'est pas nécessaire. Il peut rester installé à côté, sans conflit.
 
 ### Méthode :
 

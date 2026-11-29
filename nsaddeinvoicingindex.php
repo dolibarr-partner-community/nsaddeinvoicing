@@ -23,7 +23,7 @@
 /**
  *	\file       nsaddeinvoicing/nsaddeinvoicingindex.php
  *	\ingroup    nsaddeinvoicing
- *	\brief      Home page of nsaddeinvoicing top menu
+ *	\brief      Page d'accueil du menu supérieur de nsaddeinvoicing
  */
 
 // Chargement de l'environnement Dolibarr
