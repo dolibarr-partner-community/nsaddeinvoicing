@@ -3,7 +3,7 @@
 ## Informations
 
 - Numéro du module : 136507
-- Dernière mise à jour : 29/11/2026
+- Dernière mise à jour : 30/11/2026
 - Éditeur : [NSINFO](https://www.ns-info.fr)
 - Thème : Eldy Menu
 - Licence : GPLv3
@@ -11,7 +11,7 @@
 
 ### Version
 
-- Version : 1.0.3
+- Version : 1.0.4
 - Durée de garantie : permanente
 - PHP : 7.4 - 8.3
 - Compatibilité : Dolibarr 20.0.0 - 24.0.x

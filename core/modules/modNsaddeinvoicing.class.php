@@ -91,7 +91,7 @@ class modNsaddeinvoicing extends DolibarrModules
 			$conf->nsaddeinvoicing->enabled = 0;
 		}
 
-		// Keep the MODULEBUILDER tags : ModuleBuilder uses them to add objects, permissions, menus...
+		// Conserver les balises MODULEBUILDER : ModuleBuilder s'en sert pour ajouter les objets, les droits, les menus...
 		/* BEGIN MODULEBUILDER TABS */
 		$this->tabs = array();
 		/* END MODULEBUILDER TABS */

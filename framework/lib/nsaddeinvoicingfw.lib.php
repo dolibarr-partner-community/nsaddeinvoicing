@@ -151,7 +151,7 @@ function nsaddeinvoicingfw_nsinfoTradProviders()
  * Liens d'un fournisseur (créer le compte / obtenir la clé, documentation), toujours ouverts dans un nouvel onglet
  *
  * @param	array<string,mixed>	$provider	Définition du fournisseur (voir nsaddeinvoicingfw_nsinfoTradProviders())
- * @param	Translate			$langs		Translate
+ * @param	Translate			$langs		Objet de traduction
  * @return	string				HTML
  */
 function nsaddeinvoicingfw_nsinfoTradLinksHtml($provider, $langs)

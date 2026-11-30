@@ -1,5 +1,9 @@
 # CHANGELOG NSADDEINVOICING FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
+## 1.0.4 - 30/11/2026
+- Dernier commentaire du code resté en anglais traduit en français (descripteur du module)
+- Framework NSINFO 24.0.9 réintégré, avec son fichier de contrôle framework/MANIFEST.json
+
 ## 1.0.3 - 29/11/2026
 - Framework NSINFO intégré au module (dossier framework/, nsinfo 24.0.9), limité à ce que le module utilise : fonctions reprises une à une avec leur provenance (framework/lib/nsaddeinvoicingfw.lib.php), onglets Traduction / Sauvegarde des paramètres / ChangeLog / À propos, styles et pictos Font Awesome 7, clés de langue utilisées (nsaddeinvoicingfw.lang). Le module nsinfo n'est plus nécessaire : dépendance et contrôle à l'activation supprimés ; fonctions préfixées (nsaddeinvoicingfw_) pour cohabiter avec un module nsinfo installé, quelle que soit sa version. Désactiver puis réactiver le module après la mise à jour
 - Commentaires du code restés en anglais traduits en français
